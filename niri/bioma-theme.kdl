@@ -1,0 +1,66 @@
+// Bioma: every window has a ring, as a cell has a rim. The focused window's is
+// lit the way a cell's rim is — the light at the top, from above and slightly
+// from the left (the style guide's 165°), falling to the outline colour below;
+// the others' is the background's colour. It is niri's border, which every
+// window has, not its focus ring, which only the focused one has: the same
+// gradient, drawn inside the window's edge. At the primary the ring read
+// thicker than a cell's edge only because it was brighter. By default it is
+// as wide as a cell's rim, 2 px: niri's width is logical and global, so it
+// cannot follow the rim's physical-pixel floor per output — 2 is that floor at
+// scale 1. FOCUS RING on the NIRI settings page changes it.
+layout {
+
+    focus-ring {
+        off
+    }
+
+    border {
+        on
+        width           2
+        active-color    "#99cbff"
+        active-gradient from="#608cb9" to="#325271" angle=165 relative-to="window"
+        inactive-color  "#0d141b"
+        urgent-color    "#ff6b5d"
+    }
+
+
+    // The focused window is raised the way an invoked cell is: the style
+    // guide's shadow, 28 soft at 45 % (22 % on a light palette). A thin ring
+    // can vanish into a wallpaper of its own colour; elevation still says which
+    // window has the focus. The others lie flat, like contracted cells.
+    // Centred, not dropped 14 below as a cell's is: the shadow is there to set
+    // the ring off the wallpaper, and the ring is lit at the top.
+    shadow {
+        on
+        softness 28
+        spread 0
+        offset x=0 y=0
+        color "#00000073"
+        inactive-color "#00000000"
+    }
+
+    tab-indicator {
+        active-color   "#99cbff"
+        inactive-color "#34475b"
+        urgent-color   "#ff6b5d"
+    }
+
+    insert-hint {
+        color "#99cbff80"
+    }
+}
+
+recent-windows {
+    highlight {
+        active-color "#99cbff"
+        urgent-color "#ff6b5d"
+    }
+}
+
+// Bioma: the windows take the shell's corner radius — 20 px at 100 % of the
+// RADIUS slider in the settings cell, and in proportion below it. Written last
+// in the file that is included last, so it overrides a radius set earlier.
+window-rule {
+    geometry-corner-radius 20
+    clip-to-geometry true
+}

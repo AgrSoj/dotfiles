@@ -1,0 +1,5 @@
+// Written by Bioma's theme cell (DESKTOP). Choosing a cursor there rewrites it.
+cursor {
+    xcursor-theme "breeze_cursors"
+    xcursor-size 24
+}

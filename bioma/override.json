@@ -1,0 +1,315 @@
+{
+  "membranes": [
+    {
+      "monitor": "primary",
+      "reserve_space": true,
+      "auto_hide": false,
+      "scale": "normal",
+      "edge": "top",
+      "tissues": [
+        {
+          "cells": [
+            {
+              "enabled": true,
+              "type": "workspaces",
+              "min_width": {
+                "value": 96
+              },
+              "visibility": {
+                "type": "always"
+              },
+              "width": {
+                "max": 220
+              }
+            },
+            {
+              "enabled": true,
+              "type": "window_title",
+              "min_width": {
+                "value": 0
+              },
+              "visibility": {
+                "confirm": 0,
+                "type": "conditional",
+                "dwell": 200,
+                "exit": 1,
+                "enter": 1
+              },
+              "width": {
+                "elastic": true,
+                "max_percent": 28
+              }
+            }
+          ],
+          "orientation": "horizontal",
+          "growth": "inward",
+          "percentage": 30
+        },
+        {
+          "cells": [
+            {
+              "enabled": true,
+              "type": "media",
+              "min_width": {
+                "value": 81
+              },
+              "visibility": {
+                "confirm": 200,
+                "type": "conditional",
+                "dwell": 4000,
+                "exit": 0.005,
+                "enter": 0.02
+              },
+              "width": {
+                "elastic": true,
+                "max_percent": 22
+              }
+            },
+            {
+              "enabled": true,
+              "type": "privacy",
+              "visibility": {
+                "type": "conditional"
+              }
+            }
+          ],
+          "orientation": "horizontal",
+          "growth": "symmetric",
+          "percentage": 20
+        },
+        {
+          "cells": [
+            {
+              "enabled": true,
+              "type": "connectivity",
+              "visibility": {
+                "confirm": 0,
+                "type": "conditional",
+                "dwell": 1000,
+                "exit": 1,
+                "enter": 1
+              },
+              "min_width": {
+                "value": 64
+              }
+            },
+            {
+              "enabled": true,
+              "type": "tray",
+              "visibility": {
+                "confirm": 0,
+                "type": "conditional",
+                "dwell": 1000,
+                "exit": 1,
+                "enter": 1
+              },
+              "min_width": {
+                "value": 40
+              }
+            },
+            {
+              "enabled": true,
+              "type": "audio",
+              "visibility": {
+                "shortcut": "Mod+A",
+                "type": "always"
+              },
+              "min_width": {
+                "value": 40
+              }
+            },
+            {
+              "enabled": true,
+              "type": "settings",
+              "visibility": {
+                "shortcut": "Mod+Comma",
+                "type": "always"
+              },
+              "min_width": {
+                "value": 40
+              }
+            },
+            {
+              "enabled": true,
+              "type": "system",
+              "visibility": {
+                "shortcut": "Mod+Escape",
+                "type": "always"
+              },
+              "min_width": {
+                "value": 40
+              }
+            }
+          ],
+          "orientation": "horizontal",
+          "growth": "inward",
+          "percentage": 30
+        }
+      ]
+    }
+  ],
+  "floating": [
+    {
+      "$comment": "Two notification cells in a column: a critical one sits on top and does not leave by itself, and the ordinary ones keep going past it underneath. One block with no `options.show` shows everything, urgent first.",
+      "cells": [
+        {
+          "enabled": true,
+          "type": "notifications",
+          "min_width": {
+            "value": 220
+          },
+          "options": {
+            "show": "urgent"
+          },
+          "visibility": {
+            "confirm": 0,
+            "type": "conditional",
+            "dwell": 400,
+            "exit": 1,
+            "enter": 1
+          },
+          "width": {
+            "max": 300
+          }
+        },
+        {
+          "enabled": true,
+          "type": "notifications",
+          "min_width": {
+            "value": 220
+          },
+          "options": {
+            "show": "ordinary"
+          },
+          "visibility": {
+            "confirm": 0,
+            "type": "conditional",
+            "dwell": 400,
+            "exit": 1,
+            "enter": 1
+          },
+          "width": {
+            "max": 300
+          }
+        }
+      ],
+      "margins": {
+        "top": 12,
+        "right": 12
+      },
+      "anchor": "top-right",
+      "orientation": "vertical"
+    },
+    {
+      "cells": [
+        {
+          "enabled": true,
+          "type": "launcher",
+          "visibility": {
+            "shortcut": "Mod+Space",
+            "type": "invoked"
+          },
+          "min_width": {
+            "value": 480
+          }
+        }
+      ],
+      "orientation": "vertical",
+      "anchor": "center"
+    }
+  ],
+  "organisms": [],
+  "presets": {
+    "active": "Minimal"
+  },
+  "setup": {
+    "pending": true
+  },
+  "news": {
+    "seen": "1.0.0-beta.103"
+  },
+  "theme": {
+    "pairs": {
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/wallhaven-r28xeq.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-vibrant"
+      },
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/wp7563745.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-fidelity"
+      },
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/south-pole.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-fidelity"
+      },
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/pacman-pixel-3840x2160.png": {
+        "source": "manual",
+        "palette": "default"
+      },
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/pixel-reading.png": {
+        "source": "matugen",
+        "scheme": "scheme-fidelity"
+      },
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/snowflakes.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-fidelity"
+      },
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/tower-horizon.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-fidelity"
+      },
+      "/usr/share/bioma/assets/wallpapers/paper-tissue.jpg": {
+        "source": "matugen",
+        "scheme": "scheme-fidelity"
+      },
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/wallhaven-o529q9.png": {
+        "source": "matugen",
+        "scheme": "scheme-vibrant"
+      },
+      "/home/agersivo/Fondos de Pantalla/Fondos de pantalla/cave-sunset-view.png": {
+        "source": "matugen",
+        "scheme": "scheme-fidelity"
+      },
+      "/usr/share/bioma/assets/wallpapers/bioma-forest.jpg": {
+        "source": "manual",
+        "palette": "default"
+      }
+    },
+    "icon_base": "Black-BigSur-dark",
+    "looks_adopted": true,
+    "templates": [
+      "niri",
+      "btop",
+      "gtk3",
+      "gtk4",
+      "kcolorscheme",
+      "starship",
+      "ghostty",
+      "kitty",
+      "helix",
+      "mango",
+      "foot"
+    ],
+    "source": "matugen",
+    "matugen": {
+      "scheme": "scheme-vibrant"
+    }
+  },
+  "wallpaper": {
+    "folder": "~/Fondos de Pantalla/Fondos de pantalla",
+    "picker": "grid"
+  },
+  "launcher": {
+    "uses": {
+      "org.prismlauncher.PrismLauncher": 1,
+      "helium": 6,
+      "org.kde.dolphin": 1,
+      "cmake-gui": 1,
+      "btrfs-assistant": 1,
+      "discord": 1,
+      "steam": 1,
+      "nvidia-settings": 1,
+      "com.mitchellh.ghostty": 1
+    }
+  }
+}
